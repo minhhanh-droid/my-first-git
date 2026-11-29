@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Hello from feature" 
+=======
+Hello from branch 
+>>>>>>> feature/hello
